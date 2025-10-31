@@ -3,7 +3,7 @@
 This **Personal Budget Spreadsheet** was created by **Belal Mohamed Abd El Hamid** to help individuals organize their personal finances using Microsoft Excel.  
 The goal is to keep it simple, user-friendly, and efficient — each transaction entered on a single line automatically updates all related sheets for a complete financial overview.
 
-![Preview](https://github.com/belal-mohamed-accountant/Personal-Budget-Excel/blob/main/preview.png?raw=true)  
+![Preview](https://github.com/belal-mohamed-accountant/Personal-Budget-Excel/blob/main/Personal_Finance.png?raw=true)  
 *Balance & Tracking Sheet*
 
 ---
